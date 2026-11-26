@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-26T22:18:56.777Z
-modified: 2026-11-26T22:20:33.862Z
+modified: 2026-11-26T22:27:40.448Z
 ---
 
 - [ ] upgrade ram probably to 32 gb 2x16 gb
@@ -16,7 +16,7 @@ modified: 2026-11-26T22:20:33.862Z
 - [ ] [koss ksc75](https://koss.com/en-ca/products/ksc75)
 - [ ] [shadow armour cardigan](https://www.steady-hands.com/collections/featured/products/shadow-armor-cardigan?variant=48895243354356\&utm_source=ig\&utm_medium=social\&utm_content=link_in_bio)
 - [ ] fate core physical
-- [x] mythic gme 2e physical rulebook
+- [ ] mythic gme 2e physical rulebook
 - [ ] more minis
   - [ ] like big boss ones
     - [ ] maybe a dragon
