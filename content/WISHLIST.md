@@ -1,7 +1,7 @@
 ---
 publish: true
-created: 2026-11-27T20:53:56.625Z
-modified: 2026-11-27T17:32:29.576Z
+created: 2026-11-28T02:36:13.025Z
+modified: 2026-11-28T02:32:22.828Z
 ---
 
 - [ ] upgrade ram probably to 32 gb 2x16 gb
@@ -29,3 +29,5 @@ modified: 2026-11-27T17:32:29.576Z
 - [ ] [8bitdo ultimate](https://www.amazon.ca/Bluetooth-Controller-Joysticks-Switchable-Vibration/dp/B0F194QFT2?th=1)
 - [ ] [S.H.I.E.L.D. Omnibus](https://www.amazon.ca/S-H-I-Hickman-Weaver-Omnibus-Gerald/dp/1302966383)
 - [ ] [Crosscode Merch](https://www.makeship.com/products/ctron-plushie)
+- [ ] [Game Master's Apprentice Physical Cards](https://www.drivethrurpg.com/en/product/475920/the-gamemaster-s-apprentice-2e-base-deck?__cf_chl_rt_tk=YxmanPDAk.2Kpd4CqnfL.SBLRqPyADsZVT_criZh3IA-1795833077-1.0.1.1-c4jQHNOo7etAMuWZtN1CR6P8lvufk6uXlKrSDNIegxE)
+- \[ ]
