@@ -1,7 +1,7 @@
 ---
 publish: true
-created: 2026-11-26T22:18:56.777Z
-modified: 2026-11-26T22:27:40.448Z
+created: 2026-11-27T20:53:56.625Z
+modified: 2026-11-27T17:32:29.576Z
 ---
 
 - [ ] upgrade ram probably to 32 gb 2x16 gb
@@ -23,6 +23,8 @@ modified: 2026-11-26T22:27:40.448Z
     - [ ] maybe big golem
     - [ ] maybe a big phoenix
   - [ ] maybe a 3d printer maybe?
+  - [ ] paint primer for miniatures
+  - [ ] paint for miniatures
 - [ ] more dice
 - [ ] [8bitdo ultimate](https://www.amazon.ca/Bluetooth-Controller-Joysticks-Switchable-Vibration/dp/B0F194QFT2?th=1)
 - [ ] [S.H.I.E.L.D. Omnibus](https://www.amazon.ca/S-H-I-Hickman-Weaver-Omnibus-Gerald/dp/1302966383)
