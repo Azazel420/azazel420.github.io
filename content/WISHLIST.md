@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-28T07:03:54.692Z
-modified: 2026-11-29T08:20:12.551Z
+modified: 2026-12-02T00:41:11.626Z
 ---
 
 # Tech
@@ -36,10 +36,11 @@ modified: 2026-11-29T08:20:12.551Z
 - [ ] [mythic gme 2e physical rulebook](https://www.wordmillgames.com/page/mythic-gme.html)
 - [ ] [The Adventure Crafter](https://www.wordmillgames.com/adventure-crafter.html)
 - [ ] [Game Master's Apprentice Physical Cards](https://www.drivethrurpg.com/en/product/475920/the-gamemaster-s-apprentice-2e-base-deck?__cf_chl_rt_tk=YxmanPDAk.2Kpd4CqnfL.SBLRqPyADsZVT_criZh3IA-1795833077-1.0.1.1-c4jQHNOo7etAMuWZtN1CR6P8lvufk6uXlKrSDNIegxE)
+- [ ] [something like a small dice tower thing](https://forgedgaming.com/products/citadel-dice-tray-tower-box-storage)
 
 # Misc
 
 - [ ] [MMMM Cassette](https://needlejuicerecords.com/en-ca/products/marvin-s-marvelous-mechanical-museum-cassette)
 - [ ] [project hail mary lego](https://www.lego.com/en-us/product/project-hail-mary-11389)
-- [ ] [S.H.I.E.L.D. Omnibus](https://www.amazon.ca/S-H-I-Hickman-Weaver-Omnibus-Gerald/dp/1302966383)
+- [ ] [S.H.I.E.L.D. Omnibus](https://www.amazon.ca/S-H-I-Hickman-Weaver-Omnibus-Gerald/dp/1302966383) (basically any/all of the marvel hickman volumes from f4 to secret wars)
 - [ ] skylanders swap force boom jet (PLEASE ITS THE LAST ONE I NEED FOR THE SWAPPERS)
