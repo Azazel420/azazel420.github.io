@@ -1,8 +1,13 @@
 ---
 publish: true
 created: 2026-11-28T07:03:54.692Z
-modified: 2026-12-07T02:33:48.324Z
+modified: 2026-12-11T05:31:04.743Z
 ---
+
+# Games
+
+- [x] tomodachi life livin the dream
+- [ ] [Steam Wishlist](https://store.steampowered.com/wishlist/id/Azazel42/)
 
 # Tech
 
@@ -10,7 +15,6 @@ modified: 2026-12-07T02:33:48.324Z
 - [ ] maybe gpu too (anything that works with a 500 watt psu)
 - [ ] [8bitdo ultimate](https://www.amazon.ca/Bluetooth-Controller-Joysticks-Switchable-Vibration/dp/B0F194QFT2?th=1) (not a priority)
 - [x] [AYN Thor](https://www.ayntec.com/products/ayn-thor?variant=46692546674880)
-- [x] tomodachi life livin the dream
 - [ ] [koss ksc75](https://koss.com/en-ca/products/ksc75)
 
 # Clothes / Accessories
@@ -49,5 +53,5 @@ modified: 2026-12-07T02:33:48.324Z
 # Misc
 
 - [ ] [MMMM Cassette](https://needlejuicerecords.com/en-ca/products/marvin-s-marvelous-mechanical-museum-cassette)
-- [ ] [project hail mary lego](https://www.lego.com/en-us/product/project-hail-mary-11389)
+- [x] [project hail mary lego](https://www.lego.com/en-us/product/project-hail-mary-11389)
 - [ ] skylanders swap force boom jet (PLEASE ITS THE LAST ONE I NEED FOR THE SWAPPERS)
