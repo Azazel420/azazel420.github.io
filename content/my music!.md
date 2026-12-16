@@ -9,7 +9,6 @@ modified: 2026-12-16T05:38:27.139Z
 <iframe width="560" height="315" src="https://www.youtube.com/embed/cVk0CsqYChw?si=27E4H0ULQuosBtiW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 # miku’s inside again
-
 <iframe width="560" height="315" src="https://www.youtube.com/embed/DnEC3X-UMzA?si=3sBig0lg6neTJeTF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 # opting out

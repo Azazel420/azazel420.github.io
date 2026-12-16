@@ -16,7 +16,7 @@ i picked up some rhythm games in preparation for the new rhythm heaven game, whi
 
 and also alabaster dawn is now in early access!! it looks and plays amazing, and im so interested in what they're going to change and enhance from what they did in crosscode. it seems that they only have four elements in the game, but the different weapons you can equip, and the teasing of the giant weapon skill trees is making me so excited.
 
-tunic was really fun, the whole final puzzle was really cool.
+tunic was really fun, the whole final puzzle was really cool. 
 also the remake of the end of the greatest RPG of all time, that was so interesting, and i cant wait to see where the arg goes from here. i love the idea of the layers of parody and references they put in the game, and i just wanted to see more of the actual game.
 
 anodyne was also really neat, the world kinda reminded me a bit of off with the strange off putting nature of the different areas.

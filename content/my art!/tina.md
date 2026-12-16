@@ -4,7 +4,7 @@ created: 2024-09-29
 modified: 2025-11-09T23:57:34.794Z
 tags:
   - art
-socialImage: /images/the-art/tina.png
+socialImage: images/the-art/tina.png
 ---
 
 ![](images/the-art/tina.png)

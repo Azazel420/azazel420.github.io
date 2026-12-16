@@ -5,9 +5,10 @@ created: 2025-11-06T22:06:36.002Z
 modified: 2026-10-03T04:27:49.505Z
 ---
 
+
 # 2026
 
-- [[my blogs!/2026/untitled \(10-2026|untitled (10-2026)]])
+- [[my blogs!/2026/untitled \(10-2026\|untitled (10-2026)]])
 - [[my blogs!/2026/third quarter|third quarter]]
 - [[my blogs!/2026/second quarter!|second quarter!]]
 - [[my blogs!/2026/quarterly check up|quarterly check up]]

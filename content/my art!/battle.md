@@ -5,7 +5,7 @@ created: 2025-08-18
 modified: 2026-10-02T01:40:47.822Z
 tags:
   - art
-socialImage: /images/the-art/battle.png
+socialImage: images/the-art/battle.png
 ---
 
 ![](images/the-art/battle.png)

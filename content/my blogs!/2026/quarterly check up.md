@@ -6,6 +6,7 @@ tags:
   - blog
 ---
 
+
 hello endless void of nothingness. sorry i haven't posted anything as of late. its been somewhat difficult for me to be creative for some reason. just stuck in a rut in like everything i like doing.
 
 i watched nirvanna the band the show the movie, that was hilarious. all the little bits and references were great. i also saw project hail mary, and god that was a dream to watch. the music, cinematography, immaculate. rocky was adorable. that scene where he was looking at adrian was so cool and hypnotising. also i feel like the ending for both just really are echoing what the world needs, hope for friendship, teamwork, and compassion.

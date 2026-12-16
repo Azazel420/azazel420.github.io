@@ -8,7 +8,7 @@ tags:
 
 hey yall, good morn or eve or time. its been quite the quarter. i feel quite creatively bankrupt as of recently. not to mention the many life changes i've been through. i've played some amazing games, from desktop explorer, 1000x resist, servant of the lake.
 
-it just makes me want to work on my games again, but i still feel like i have no ideas for good anything, yknow? i've also been quite sick, my nose was clogged for months.
+it just makes me want to work on my games again, but i still feel like i have no ideas for good anything, yknow? i've also been quite sick, my nose was clogged for months. 
 
 i watched community over the summer, the hadestown proshot was awesome (which i watched twice), oh yeah, i've also been (legally) reading marvel comics, i've just finished civil war after starting with the marvels and the sentry mini series from the 2000s (i follow cogu), and it is quite the mountain to climb, but i will say it is semi-worth it. i hope to get to at least avengers vs x-men before doomsday comes out, but if i somehow get to secret wars, i think i will be amazed.
 
@@ -21,3 +21,6 @@ i've been working on an artistic rework of the map. and by working on, i mean i 
 but yeah, still struggling in my arts and stuff and things and stuff.
 
 im good at english.
+
+
+
