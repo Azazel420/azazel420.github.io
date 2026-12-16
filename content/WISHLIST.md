@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-28T07:03:54.692Z
-modified: 2026-12-11T05:31:04.743Z
+modified: 2026-12-16T05:29:40.548Z
 ---
 
 # Games
@@ -42,13 +42,14 @@ modified: 2026-12-11T05:31:04.743Z
 - [ ] [Game Master's Apprentice Physical Cards](https://www.drivethrurpg.com/en/product/475920/the-gamemaster-s-apprentice-2e-base-deck?__cf_chl_rt_tk=YxmanPDAk.2Kpd4CqnfL.SBLRqPyADsZVT_criZh3IA-1795833077-1.0.1.1-c4jQHNOo7etAMuWZtN1CR6P8lvufk6uXlKrSDNIegxE)
 - [ ] [something like a small dice tower thing](https://forgedgaming.com/products/citadel-dice-tray-tower-box-storage)
 
-# Comics
+# Comics (single comics from any of these runs would also be cool)
 
 - [ ] [S.H.I.E.L.D. Omnibus](https://www.amazon.ca/S-H-I-Hickman-Weaver-Omnibus-Gerald/dp/1302966383)
 - [ ] [Avengers Vol. 1 Omnibus](https://www.amazon.ca/Avengers-Jonathan-Hickman-Omnibus-Printing/dp/1302972030?dib=eyJ2IjoiMSJ9.Xngfhd-is7a_8dmha9rLFf2cKipVeDxqgHGlwAN29hebYpVb6-8GO40TAGJvjda0dcFnnzha4HRyKVedDTtfPOlU9Yt-Gs7BNsSpl4lqy527OSQkui41ktqGaBe5AkPdEvVMFF6_ufCNsrOfSaPpAjhTbJgwQ6CSM2OY8q6kMvJCZ4XLlW-1SmbvUnhTMnvy0-UWVq5AFtRgJ_meaA7lC6kxUgnukepbZvBVM0Zp0UwmMcSk9LRGi2wCV8ZJ38OjRex0YCIsy2DbCsyirlfcer_0IyzufdGB2rYL6ZJpwe8.V1FLcNVL8D9jmuDwDIJZEp3tTQXIavLFJkcM9ZieaRo\&dib_tag=se\&keywords=hickman+omnibus\&qid=1796610481\&sr=8-2)
 - [ ] [Avengers Vol. 2 Omnibus](https://www.amazon.ca/Avengers-Jonathan-Hickman-Omnibus-Printing/dp/1302945491?dib=eyJ2IjoiMSJ9.Xngfhd-is7a_8dmha9rLFf2cKipVeDxqgHGlwAN29hebYpVb6-8GO40TAGJvjda0dcFnnzha4HRyKVedDTtfPOlU9Yt-Gs7BNsSpl4lqy527OSQkui41ktqGaBe5AkPdEvVMFF6_ufCNsrOfSaPpAjhTbJgwQ6CSM2OY8q6kMvJCZ4XLlW-1SmbvUnhTMnvy0-UWVq5AFtRgJ_meaA7lC6kxUgnukepbZvBVM0Zp0UwmMcSk9LRGi2wCV8ZJ38OjRex0YCIsy2DbCsyirlfcer_0IyzufdGB2rYL6ZJpwe8.V1FLcNVL8D9jmuDwDIJZEp3tTQXIavLFJkcM9ZieaRo\&dib_tag=se\&keywords=hickman+omnibus\&qid=1796610481\&sr=8-1)
 - [ ] [Secret Wars 2015 TPB](https://www.amazon.ca/Secret-Wars-Jonathan-Hickman/dp/0785198954/138-0610752-7096434?pd_rd_w=rGSrw\&content-id=amzn1.sym.50c0cfae-e0f5-4f79-aca4-fdd0311f8ac3\&pf_rd_p=50c0cfae-e0f5-4f79-aca4-fdd0311f8ac3\&pf_rd_r=62PJBEEMTY6YCN9SMJJ4\&pd_rd_wg=K115G\&pd_rd_r=f51251e2-b560-40b1-9354-c07b94ad38d9\&pd_rd_i=0785198954\&psc=1)
-- [ ] if the hickman f4 and ff omnibuses ever come back / people are selling their old copies, having those would be cool.
+- [ ] if the hickman f4 and ff omnibuses ever come back / people are selling their old copies, having those would be cool. (anything hickman really)
+- [ ] [Sentry (2000)](https://www.amazon.ca/SENTRY-NEW-PRINTING-2/dp/1302958712)
 
 # Misc
 
