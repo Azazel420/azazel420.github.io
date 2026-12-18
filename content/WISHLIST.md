@@ -1,7 +1,7 @@
 ---
 publish: true
-created: 2026-11-28T07:03:54.692Z
-modified: 2026-12-16T05:29:40.548Z
+created: 2026-12-16T06:05:55.749Z
+modified: 2026-12-16T06:05:40.320Z
 ---
 
 # Games
@@ -43,6 +43,7 @@ modified: 2026-12-16T05:29:40.548Z
 - [ ] [Secret Wars 2015 TPB](https://www.amazon.ca/Secret-Wars-Jonathan-Hickman/dp/0785198954/138-0610752-7096434?pd_rd_w=rGSrw&content-id=amzn1.sym.50c0cfae-e0f5-4f79-aca4-fdd0311f8ac3&pf_rd_p=50c0cfae-e0f5-4f79-aca4-fdd0311f8ac3&pf_rd_r=62PJBEEMTY6YCN9SMJJ4&pd_rd_wg=K115G&pd_rd_r=f51251e2-b560-40b1-9354-c07b94ad38d9&pd_rd_i=0785198954&psc=1)
 - [ ] if the hickman f4 and ff omnibuses ever come back / people are selling their old copies, having those would be cool. (anything hickman really)
 - [ ] [Sentry (2000)](https://www.amazon.ca/SENTRY-NEW-PRINTING-2/dp/1302958712)
+- [ ] anything from dna's cosmic would be cool too (annihilation - thanos imperative, primarily og annihilation, conquest, and thanos imperative)
 # Misc
 - [ ] [MMMM Cassette](https://needlejuicerecords.com/en-ca/products/marvin-s-marvelous-mechanical-museum-cassette)
 - [x] [project hail mary lego](https://www.lego.com/en-us/product/project-hail-mary-11389)
