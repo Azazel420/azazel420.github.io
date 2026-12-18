@@ -8,6 +8,7 @@ modified: 2026-10-03T04:27:49.505Z
 
 # 2026
 
+- [[my blogs!/2026/doomsday - a global whatevernon|doomsday - a global whatevernon]]
 - [[my blogs!/2026/not untitled|not untitled]]
 - [[my blogs!/2026/third quarter|third quarter]]
 - [[my blogs!/2026/second quarter!|second quarter!]]
