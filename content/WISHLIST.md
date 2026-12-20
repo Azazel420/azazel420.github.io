@@ -1,14 +1,14 @@
 ---
 publish: true
 created: 2026-12-16T06:05:55.749Z
-modified: 2026-12-16T06:05:40.320Z
+modified: 2026-12-20T21:13:12.093Z
 ---
 
 # Games
 - [x] tomodachi life livin the dream
 - [ ] [Steam Wishlist](https://store.steampowered.com/wishlist/id/Azazel42/)
 # Tech
-- [ ] upgrade ram probably to 32 gb 2x16 gb (HIGH PRIORITY)
+- [x] upgrade ram probably to 32 gb 2x16 gb (HIGH PRIORITY)
 - [ ] maybe gpu too (anything that works with a 500 watt psu)
 - [ ] [8bitdo ultimate](https://www.amazon.ca/Bluetooth-Controller-Joysticks-Switchable-Vibration/dp/B0F194QFT2?th=1) (not a priority)
 - [x] [AYN Thor](https://www.ayntec.com/products/ayn-thor?variant=46692546674880)
