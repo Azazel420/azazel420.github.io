@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-16T06:05:55.749Z
-modified: 2026-12-20T21:13:12.093Z
+modified: 2026-12-22T18:05:15.474Z
 ---
 
 # Games
@@ -10,6 +10,7 @@ modified: 2026-12-20T21:13:12.093Z
 # Tech
 - [x] upgrade ram probably to 32 gb 2x16 gb (HIGH PRIORITY)
 - [ ] maybe gpu too (anything that works with a 500 watt psu)
+- [ ] also like more space probably in ssds
 - [ ] [8bitdo ultimate](https://www.amazon.ca/Bluetooth-Controller-Joysticks-Switchable-Vibration/dp/B0F194QFT2?th=1) (not a priority)
 - [x] [AYN Thor](https://www.ayntec.com/products/ayn-thor?variant=46692546674880)
 - [ ] [koss ksc75](https://koss.com/en-ca/products/ksc75)
